@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lista--Formularz</string>
+    <string-array name="difficulty">
+        <item>Łatwy</item>
+        <item>Średni</item>
+        <item>Trudny</item>
+    </string-array>
+</resources>
